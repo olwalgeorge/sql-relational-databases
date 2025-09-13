@@ -1,0 +1,89 @@
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Database Connection Files
+.env
+*.env
+config/database.properties
+database.properties
+
+# Database Dumps and Backups
+*.sql.backup
+*.dump
+*.bak
+backup/
+dumps/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+log/
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Compiled Kotlin/Java Files (for future integration)
+*.class
+target/
+build/
+.gradle/
+*.jar
+*.war
+
+# Maven/Gradle
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Kotlin Specific
+*.kotlin_module
+.kotlin/
+
+# Docker (if used)
+docker-compose.override.yml
+.dockerignore
+
+# Documentation Build Files
+docs/_build/
+docs/.doctrees/
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Personal Notes and Drafts
+notes.txt
+draft.md
+personal/
+
+# Database Migration Temp Files
+migration_backup/
+rollback/
