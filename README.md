@@ -79,3 +79,34 @@ sql-relational-databases/
 ## Risk Mitigation
 1. **Limited SQL Experience:** Using online tutorials, official documentation, and peer consultation
 2. **Integration Issues:** Starting integration early and using Quarkus community resources
+
+## Getting Started
+
+### 1. **Environment Setup:**
+```bash
+# Copy the environment template
+copy .env.example .env
+
+# Edit .env file and set your PostgreSQL password
+# DB_PASSWORD=your_actual_password
+```
+
+### 2. **Database Setup:**
+```bash
+# Install PostgreSQL locally
+# Run the setup script
+.\setup-fixed.ps1
+```
+
+### 3. **Testing:**
+```bash
+# Run demonstration queries
+.\demo-presentation.sql
+```
+
+## Security Notes
+
+⚠️ **Important:** Never commit passwords to version control!
+- The `.env` file contains your actual password and is ignored by git
+- Use `.env.example` as a template for others  
+- All scripts now reference environment variables, not hardcoded passwords
